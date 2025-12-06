@@ -1,0 +1,37 @@
+.main__article {
+    &--card {
+        background-color: white;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        border-radius: 10px;
+        padding: 1rem;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    }
+}
+.article {
+    &__img {
+        width: 100%;
+        height: auto;
+    }
+    &__button {
+        @extend .button;
+        cursor: pointer;
+    }
+    &__paragraph{
+        &--sku {
+            color: gray;
+        }
+    }
+    &__span {
+        &--nombre {
+            font-size: 16px;
+            font-weight: 700;
+        }
+        &--price {
+            font-size: 20px;
+            font-weight: 700;
+        }
+    }
+}

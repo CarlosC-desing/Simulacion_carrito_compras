@@ -1,0 +1,23 @@
+.footer {
+    background-color: rgb(15, 15, 15);
+    display: flex;
+    padding: 20px;
+    align-items: center;
+    justify-content: space-between;
+    &__list {
+        color: whitesmoke;
+        list-style: none;
+        display: flex;
+        gap: 20px;
+        font-size: 14px;
+        margin: 0;
+    }
+    &__item {
+        margin: 0;
+        padding: 5px 0;
+        cursor: pointer;
+    }
+    &__item:hover {
+        color: rgb(0, 102, 255);
+    }
+}

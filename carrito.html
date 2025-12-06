@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mercado Libre- Carrito de Compras</title>
+  <link rel="icon" href="assets/img/Mercado_libre_logo.png">
+  <link rel="stylesheet" href="assets/css/main.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Oswald:wght@200..700&family=Roboto:wght@400;700&display=swap"
+    rel="stylesheet">
+</head>
+
+<body>
+    <header class="header">
+        <div class="header__container">
+            <img class="header__logo" src="assets/img/Mercado_libre.png" alt="Mercado Libre">
+            <input class="header__input" type="text" placeholder="Buscar productos, marcas y más...">
+            <span class="header__span">Blackfriday</span>
+            <span class="header__span--descuento">50% off</span>
+        </div>
+        <nav class="header__nav">
+            <div class="nav__left">
+                <ul class="nav__list">
+                    <li class="nav__item">Categorías</li>
+                </ul>
+            </div>
+            <div class="nav__center">
+                <ul class="nav__list">
+                    <li class="nav__item">Historial</li>
+                    <li class="nav__item">Tiendas Oficiales</li>
+                    <li class="nav__item">Ofertas</li>
+                    <li class="nav__item">Vender</li>
+                    <li class="nav__item">Ayuda</li>
+                </ul>
+            </div>
+            <div class="nav__right">
+                <ul class="nav__list">
+                    <li class="nav__item">Crea tu cuenta</li>
+                    <li class="nav__item">Ingresa</li>
+                    <li class="nav__item">Mis compras</li>
+                    <li class="nav__item"><a href="index.html" class="nav__button">Seguir comprando</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main class="main">
+        <div class="main__container">
+            <table class="cart__table">
+                <thead>
+                    <tr>
+                        <th>Producto</th>
+                        <th>Imagen</th>
+                        <th>Precio</th>
+                        <th>Cantidad</th>
+                        <th>Subtotal</th>
+                    </tr>
+                </thead>
+                <tbody id="tablaCarrito"></tbody>
+                <tfoot>
+                    <tr>
+                        <td colspan="4" style="text-align:right;">Total</td>
+                        <td id="totalCompra"></td>
+                    </tr>
+                </tfoot>
+            </table>
+        </div>
+         <button id="vaciarCarrito">Vaciar carrito</button>
+    </main>
+
+
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="assets/js/carrito.js"></script>
+</body>
+
+</html>
